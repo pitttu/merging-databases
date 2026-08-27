@@ -1,0 +1,19 @@
+INFORME DE VALIDACION - merge_location.R
+Generado: 2026-08-26 19:38:40
+
+Fuente: rattle.data 1.0.2 (CRAN Archive) -- fuente confirmada
+Observaciones en la fuente: 145.460
+Observaciones completas en las 6 variables: 73.643
+Claves ambiguas en la fuente: 0
+
+Filas de Base6: 7001
+Filas con Location recuperada: 7001
+Locations distintas: 26
+Rango de fechas: 2007-11-05 a 2017-06-25
+
+Pruebas:
+  [OK] Tasa de match: 100.00%
+  [OK] Locations con mas de un koppen: 0 (debe ser 0)
+  [OK] Concordancia estacional: 1.0000 (azar ~0.25)
+
+Conclusion: merge solido.

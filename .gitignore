@@ -1,0 +1,9 @@
+# R Markdown cache (regenerable)
+informe_investigacion_cache/
+
+# Claude Code local settings
+.claude/
+
+# Downloaded R package tarballs / binaries (reproducible via install.packages)
+datos_fuente/*.tar.gz
+datos_fuente/*.rds
